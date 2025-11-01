@@ -1,0 +1,51 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+<meta charset="UTF-8" /> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+<title>exo07</title> 
+</head> 
+<body> 
+<h1>Créer un compte:</h1> 
+ <form>
+    <fieldset>
+      <legend>Identité</legend>
+      <label>Nom :</label>
+      <input type="text" id="nom" name="nom" required><br><br>
+
+      <label>Prénom :</label>
+      <input type="text" id="prenom" name="prenom" required><br><br>
+
+      <label>Date de naissance :</label>
+      <input type="date" id="naissance" name="naissance" min="1990-11-11" max="2025-11-11">
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact</legend>
+      <label >Téléphone :</label>
+      <input type="tel"  
+      pattern=": ^0[5-7]\d{8}$" ><br><br>
+      <label>Site personnel :</label>
+      <input type="url" id="site" name="site">
+    </fieldset>
+
+    <fieldset>
+      <legend>Sécurité</legend>
+      <label>Mot de passe :</label>
+      <input type="password" minlength="8" required><br><br>
+
+      <label>Confirmation :</label>
+      <input type="password" name="confirmation" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Préférences</legend>
+      <label><input type="checkbox" name="newsletter"> Recevoir la newsletter</label><br>
+      <label><input type="radio" name="role" value="etudiant"> Étudiant</label>
+      <label><input type="radio" name="role" value="pro"> Professionnel</label>
+    </fieldset>
+
+    <button type="submit">Créer le compte</button>
+  </form>
+</body> 
+</html> 
